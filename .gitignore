@@ -1,0 +1,26 @@
+# Ren'Py generated files
+*.rpyc
+*.rpymc
+*.rpyb
+cache/
+saves/
+log.txt
+errors.txt
+traceback.txt
+
+# Build output
+*-dists/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+*.bak
